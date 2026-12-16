@@ -91,13 +91,3 @@ This [google drive folder](https://drive.google.com/drive/folders/1Kcu9TbIa9Z50p
 
 The evaluation framework implementations are based on the [SWE-bench](https://github.com/swe-bench/SWE-bench) and [polyglot-benchmark](https://github.com/Aider-AI/polyglot-benchmark) repositories.
 
-## Citing
-If you find this project useful, please consider citing:
-```bibtex
-@article{zhang2025darwin,
-  title={Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents},
-  author={Zhang, Jenny and Hu, Shengran and Lu, Cong and Lange, Robert and Clune, Jeff},
-  journal={arXiv preprint arXiv:2505.22954},
-  year={2025}
-}
-```
